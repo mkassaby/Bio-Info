@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330" role="img" aria-labelledby="t d">
+<title id="t">Test accuracy by model, PubMed RCT sentence classification</title>
+<desc id="d">TF-IDF bigrams 76.48%, scispaCy embeddings 77.22%, bigrams plus embeddings 81.70%, adding sentence position about 88%.</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}</style>
+<rect width="640" height="330" rx="12" fill="#1a1a19"/>
+<text x="24" y="38" font-size="18" font-weight="700" fill="#f0efec">Each feature added moves accuracy up</text>
+<text x="24" y="60" font-size="13" fill="#c3c2b7">Test accuracy, Logistic Regression throughout. The last figure is approximate in the report.</text>
+<line x1="200.0" x2="200.0" y1="94" y2="290" stroke="#2d2d2b" stroke-width="1"/>
+<text x="200.0" y="308" font-size="12" text-anchor="middle" fill="#9a998f">0%</text>
+<line x1="276.0" x2="276.0" y1="94" y2="290" stroke="#2d2d2b" stroke-width="1"/>
+<text x="276.0" y="308" font-size="12" text-anchor="middle" fill="#9a998f">20%</text>
+<line x1="352.0" x2="352.0" y1="94" y2="290" stroke="#2d2d2b" stroke-width="1"/>
+<text x="352.0" y="308" font-size="12" text-anchor="middle" fill="#9a998f">40%</text>
+<line x1="428.0" x2="428.0" y1="94" y2="290" stroke="#2d2d2b" stroke-width="1"/>
+<text x="428.0" y="308" font-size="12" text-anchor="middle" fill="#9a998f">60%</text>
+<line x1="504.0" x2="504.0" y1="94" y2="290" stroke="#2d2d2b" stroke-width="1"/>
+<text x="504.0" y="308" font-size="12" text-anchor="middle" fill="#9a998f">80%</text>
+<line x1="580.0" x2="580.0" y1="94" y2="290" stroke="#2d2d2b" stroke-width="1"/>
+<text x="580.0" y="308" font-size="12" text-anchor="middle" fill="#9a998f">100%</text>
+<text x="188" y="121" font-size="13" text-anchor="end" fill="#f0efec">TF-IDF bigrams</text>
+<path d="M200 104 H486.624 A4 4 0 0 1 490.624 108 V124 A4 4 0 0 1 486.624 128 H200 Z" fill="#3987e5"/>
+<text x="498.624" y="121" font-size="13" font-weight="600" fill="#f0efec">76.48%</text>
+<text x="188" y="173" font-size="13" text-anchor="end" fill="#f0efec">scispaCy embeddings</text>
+<path d="M200 156 H489.436 A4 4 0 0 1 493.436 160 V176 A4 4 0 0 1 489.436 180 H200 Z" fill="#3987e5"/>
+<text x="501.436" y="173" font-size="13" font-weight="600" fill="#f0efec">77.22%</text>
+<text x="188" y="225" font-size="13" text-anchor="end" fill="#f0efec">Bigrams + embeddings</text>
+<path d="M200 208 H506.46 A4 4 0 0 1 510.46 212 V228 A4 4 0 0 1 506.46 232 H200 Z" fill="#3987e5"/>
+<text x="518.46" y="225" font-size="13" font-weight="600" fill="#f0efec">81.70%</text>
+<text x="188" y="277" font-size="13" text-anchor="end" fill="#f0efec">+ sentence position</text>
+<path d="M200 260 H530.4 A4 4 0 0 1 534.4 264 V280 A4 4 0 0 1 530.4 284 H200 Z" fill="#3987e5"/>
+<text x="542.4" y="277" font-size="13" font-weight="600" fill="#f0efec">~88%</text>
+</svg>
